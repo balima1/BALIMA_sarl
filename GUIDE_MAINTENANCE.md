@@ -1,0 +1,37 @@
+# Guide de maintenance
+
+## Modifier un texte
+Chaque texte porte un repère, par exemple `data-i18n="home.h1"`.
+Modifier **les deux** : `locales/fr.json` et `locales/en.json` (même clé).
+Modifier aussi le texte français dans la page HTML (il s'affiche avant le chargement et sert au référencement).
+Le texte de `fr.json` remplace celui du HTML à l'affichage.
+
+L'en-tête et le pied de page sont répétés dans chaque fichier HTML : utiliser « Rechercher et remplacer »
+dans tous les fichiers (utile pour les téléphones, l'e-mail et les réseaux sociaux).
+
+## Coordonnées
+Rechercher `25 00 00 00`, `22625000000`, `70 00 00 00`, `22670000000`, `contact@balima-sarl.com`,
+`Secteur 15`, `linkedin.com` et `facebook.com` (HTML et JSON).
+Carte : dans `contact.html`, remplacer `12.3714,-1.5197` par la position réelle.
+
+## Remplacer une image
+    python outils/optimiser_image.py photo.jpg assets/img/services/eau-potable
+Reprendre le nom de l'image à remplacer. La bannière d'accueil utilise `assets/img/hero/accueil`
+(`.jpg`, `.webp`, `-800.jpg`, `-800.webp` ; à préparer avec un éditeur d’images, 1376 et 800 px de large) et `partage.jpg` (1200 × 630).
+Portraits : `assets/img/team/membre-1.jpg` et `.webp` (600 × 450), sans version mobile.
+Logo : remplacer `assets/img/logo/logo.svg`.
+
+## Ajouter un projet
+1. Préparer les photos avec l'outil ci-dessus, dans `assets/img/projects/`.
+2. Dans `assets/js/projects-data.js`, copier un bloc, changer `id` (unique), les textes `fr` et `en`,
+   `category`, `image` et `photos`.
+
+Les textes des projets sont dans ce fichier (et non dans les JSON) pour qu'un projet tienne en un seul bloc.
+Les trois photos « avant, pendant, après » sont des visuels temporaires communs à tous les projets.
+
+## Retirer les mentions « À remplacer »
+Seulement une fois le contenu réel en place :
+- pages HTML : supprimer l'élément `<span class="todo ...">…</span>` correspondant ;
+- projets : supprimer la ligne `placeholder: true` du projet.
+
+Retirer aussi la phrase « Valeurs indicatives, à valider » (`about.figures.sub`) après validation des chiffres.
