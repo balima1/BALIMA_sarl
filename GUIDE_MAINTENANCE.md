@@ -21,13 +21,16 @@ Reprendre le nom de l'image à remplacer. La bannière d'accueil utilise `assets
 Portraits : `assets/img/team/membre-1.jpg` et `.webp` (600 × 450), sans version mobile.
 Logo : remplacer `assets/img/logo/logo.svg`.
 
+## Aspects techniques des prestations
+Dans `services.html`, chaque prestation est un bloc `<details>`. Modifier le texte dans ce bloc et sous la même
+clé dans `locales/fr.json` et `en.json`.
+
 ## Ajouter un projet
 1. Préparer les photos avec l'outil ci-dessus, dans `assets/img/projects/`.
 2. Dans `assets/js/projects-data.js`, copier un bloc, changer `id` (unique), les textes `fr` et `en`,
-   `category`, `image` et `photos`.
+   `category` et `image` (une seule photo par projet).
 
 Les textes des projets sont dans ce fichier (et non dans les JSON) pour qu'un projet tienne en un seul bloc.
-Les trois photos « avant, pendant, après » sont des visuels temporaires communs à tous les projets.
 
 ## Retirer les mentions « À remplacer »
 Seulement une fois le contenu réel en place :
