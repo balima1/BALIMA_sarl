@@ -10,16 +10,15 @@ L'en-tête et le pied de page sont répétés dans chaque fichier HTML : utilise
 dans tous les fichiers (utile pour les téléphones, l'e-mail et les réseaux sociaux).
 
 ## Coordonnées
-Rechercher `25 00 00 00`, `22625000000`, `70 00 00 00`, `22670000000`, `contact@balima-sarl.com`,
-`Secteur 15`, `linkedin.com` et `facebook.com` (HTML et JSON).
-Carte : dans `contact.html`, remplacer `12.3714,-1.5197` par la position réelle.
+Rechercher `79 70 70 91`, `22679707091`, `mtp-sarl@gmail.com`, `Secteur 09`, `5546` dans les HTML et les JSON.
+Carte : dans `contact.html`, remplacer `12.3714,-1.5197` par la position exacte du siège.
 
 ## Remplacer une image
     python outils/optimiser_image.py photo.jpg assets/img/services/eau-potable
 Reprendre le nom de l'image à remplacer. La bannière d'accueil utilise `assets/img/hero/accueil`
 (`.jpg`, `.webp`, `-800.jpg`, `-800.webp` ; à préparer avec un éditeur d’images, 1376 et 800 px de large) et `partage.jpg` (1200 × 630).
 Portraits : `assets/img/team/membre-1.jpg` et `.webp` (600 × 450), sans version mobile.
-Logo : remplacer `assets/img/logo/logo.svg`.
+Logo : remplacer `assets/img/logo/logo-mtp.png` et `favicon.png`.
 
 ## Aspects techniques des prestations
 Dans `services.html`, chaque prestation est un bloc `<details>`. Modifier le texte dans ce bloc et sous la même
@@ -44,5 +43,5 @@ Seulement une fois le contenu réel en place :
 Retirer aussi la phrase « Valeurs indicatives, à valider » (`about.figures.sub`) après validation des chiffres.
 
 ## Après une modification du style ou des scripts
-Augmenter le numéro `?v=4` dans toutes les pages HTML (et dans `assets/js/i18n.js` pour les traductions) :
+Augmenter le numéro `?v=5` dans toutes les pages HTML (et dans `assets/js/i18n.js` pour les traductions) :
 les navigateurs rechargeront alors les nouveaux fichiers.

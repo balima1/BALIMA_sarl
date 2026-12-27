@@ -1,4 +1,4 @@
-# BALIMA SARL — site institutionnel
+# MTP SARL — site institutionnel
 
 Site statique HTML, CSS et JavaScript, bilingue FR / EN, sans base de données.
 
@@ -19,7 +19,7 @@ les contenus sont fictifs. Supprimer cette ligne (marquée PROVISOIRE) à la mis
    puis remplacer `VOTRE_ID` à la première ligne de code de `assets/js/form.js`.
    Si l'identifiant est `https://formspree.io/f/abcd1234`, saisir `abcd1234`.
    Envoyer un message d'essai et vérifier sa réception.
-2. **Domaine** : remplacer partout `https://balima-sarl.example` par l'adresse réelle
+2. **Domaine** : remplacer partout `https://balima1.github.io/BALIMA_sarl` par l'adresse réelle
    (pages HTML, `sitemap.xml`, `robots.txt`).
 3. **Contenus** : remplacer tout ce qui porte la mention « À remplacer » (voir `GUIDE_MAINTENANCE.md`).
 4. **Pages légales** : compléter les champs entre crochets.
@@ -27,7 +27,7 @@ les contenus sont fictifs. Supprimer cette ligne (marquée PROVISOIRE) à la mis
 ## Déploiement
     git init
     git add .
-    git commit -m "Site BALIMA SARL"
+    git commit -m "Site MTP SARL"
     git branch -M main
     git remote add origin https://github.com/VOTRE_COMPTE/BALIMA_sarl.git
     git push -u origin main
