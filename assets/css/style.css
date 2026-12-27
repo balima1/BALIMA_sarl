@@ -151,3 +151,11 @@ input,select,textarea{width:100%;font:inherit;padding:11px 14px;border:1px solid
 .slide img{width:100%;height:100%;object-fit:cover}
 .pause{position:absolute;left:16px;bottom:44px;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid #fff;background:rgba(6,28,58,.6);color:#fff;cursor:pointer}
 .slide:nth-child(2) img{object-position:50% 25%}
+/* Effets d'entrée */
+.reveal{opacity:0}
+.reveal.in{animation:entree .8s ease-out both}
+@keyframes entree{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes fondu{from{opacity:0}to{opacity:1}}
+.slide{transition:opacity 1.2s!important}
+@media (prefers-reduced-motion:reduce){.reveal.in{animation-name:fondu}}
+@media print{.reveal{opacity:1}}
