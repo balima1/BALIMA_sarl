@@ -32,5 +32,31 @@
     button.textContent = on ? '❚❚' : '▶';
   };
   button.addEventListener('click', () => run(!timer));
-  run(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  run(true); // démarrage automatique ; le bouton pause permet d'arrêter
+})();
+
+/* Effets d'entrée : les blocs apparaissent quand on arrive à leur hauteur. */
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+  const SELECTOR = '.section-head, .split > *, .grid > li, .contact > *, .filters, .prose > h2, .split-cta > *, .page-hero .wrap > *, .hero-txt > *';
+  const observer = new IntersectionObserver((entries) => {
+    entries.filter((e) => e.isIntersecting).forEach((e, i) => {
+      e.target.style.animationDelay = `${Math.min(i, 5) * 120}ms`;
+      e.target.classList.add('in');
+      observer.unobserve(e.target);
+    });
+  }, { threshold: 0.08 });
+
+  const watch = (elements) => elements.forEach((el) => {
+    el.classList.add('reveal');
+    el.addEventListener('animationend', (e) => {
+      if (e.target === el) el.classList.remove('reveal', 'in');
+    });
+    observer.observe(el);
+  });
+
+  watch(document.querySelectorAll(SELECTOR));
+  // Les cartes des réalisations sont créées en JavaScript, après le chargement.
+  const list = document.getElementById('projects');
+  if (list) new MutationObserver(() => watch(list.querySelectorAll(':scope > li'))).observe(list, { childList: true });
 })();
