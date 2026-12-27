@@ -10,7 +10,7 @@ L'en-tête et le pied de page sont répétés dans chaque fichier HTML : utilise
 dans tous les fichiers (utile pour les téléphones, l'e-mail et les réseaux sociaux).
 
 ## Coordonnées
-Rechercher `79 70 70 91`, `22679707091`, `mtp-sarl@gmail.com`, `Secteur 09`, `5546` dans les HTML et les JSON.
+Rechercher `77 46 52 26`, `22677465226`, `touvinbal@gmail.com`, `Secteur 09`, `5546` dans les HTML et les JSON.
 Carte : dans `contact.html`, remplacer `12.3714,-1.5197` par la position exacte du siège.
 
 ## Remplacer une image
@@ -23,7 +23,10 @@ le même nom** (extension `.jpg` comprise, en minuscules). Attendre environ 10 m
 | `a_propos1.jpg` | présentation (accueil) et « Notre histoire » |
 | `eau_potable1.jpg`, `assainissement1.jpg`, `am_nagement.jpg` | les trois domaines (accueil et services) |
 | `realisation1.jpg` à `realisation6.jpg` | les six projets |
-| `directeur.jpg` | Directeur général |
+| `directeur.jpg` | Directeur général (portrait) |
+
+Tailles conseillées : diaporama 1920 × 1080 ; présentation et domaines 1200 × 900 ; projets 1200 × 750 ;
+Directeur général 800 × 1000. Moins de 300 Ko par image.
 
 Logo : `assets/img/logo/logo-mtp.png` et `favicon.png`.
 
@@ -38,13 +41,7 @@ clé dans `locales/fr.json` et `en.json`.
 
 Les textes des projets sont dans ce fichier (et non dans les JSON) pour qu'un projet tienne en un seul bloc.
 
-## Retirer les mentions « À remplacer »
-Seulement une fois le contenu réel en place :
-- pages HTML : supprimer l'élément `<span class="todo ...">…</span>` correspondant ;
-- projets : supprimer la ligne `placeholder: true` du projet.
-
-Retirer aussi la phrase « Valeurs indicatives, à valider » (`about.figures.sub`) après validation des chiffres.
-
-## Après une modification du style ou des scripts
-Augmenter le numéro `?v=5` dans toutes les pages HTML (et dans `assets/js/i18n.js` pour les traductions) :
-les navigateurs rechargeront alors les nouveaux fichiers.
+## Avant la mise en ligne définitive
+Vérifier les chiffres clés, l’histoire, les projets, les horaires et les aspects techniques : ils sont provisoires.
+Remettre les coordonnées officielles, puis retirer la mention « Version de démonstration » (`foot.demo`)
+et la ligne `noindex` marquée PROVISOIRE dans chaque page.
