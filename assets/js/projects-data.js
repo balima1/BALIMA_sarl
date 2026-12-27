@@ -1,7 +1,7 @@
 /*
  * RÉALISATIONS — pour ajouter un projet, copiez un bloc { ... } et modifiez-le.
  * category : "water" (eau potable), "san" (assainissement) ou "agri" (hydro-agricole).
- * image / photos : noms de fichiers de assets/img/projects/, sans extension
+ * image : nom du fichier photo (une seule par projet), pris dans de assets/img/projects/, sans extension
  *   (il faut : nom.jpg, nom.webp, nom-600.jpg et nom-600.webp).
  * Ces projets sont FICTIFS : à remplacer, puis supprimez "placeholder: true".
  */
@@ -31,11 +31,6 @@ window.PROJECTS = [
       "client": "[Client to be specified]",
       "partners": "[Partners to be specified]"
     },
-    "photos": {
-      "before": "avant",
-      "during": "pendant",
-      "after": "apres"
-    },
     placeholder: true
   },
   {
@@ -62,11 +57,6 @@ window.PROJECTS = [
       "results": "Effluent treated before discharge.",
       "client": "[Client to be specified]",
       "partners": "[Partners to be specified]"
-    },
-    "photos": {
-      "before": "avant",
-      "during": "pendant",
-      "after": "apres"
     },
     placeholder: true
   },
@@ -95,11 +85,6 @@ window.PROJECTS = [
       "client": "[Client to be specified]",
       "partners": "[Partners to be specified]"
     },
-    "photos": {
-      "before": "avant",
-      "during": "pendant",
-      "after": "apres"
-    },
     placeholder: true
   },
   {
@@ -126,11 +111,6 @@ window.PROJECTS = [
       "results": "Water points closer to the villages served.",
       "client": "[Client to be specified]",
       "partners": "[Partners to be specified]"
-    },
-    "photos": {
-      "before": "avant",
-      "during": "pendant",
-      "after": "apres"
     },
     placeholder: true
   },
@@ -159,11 +139,6 @@ window.PROJECTS = [
       "client": "[Client to be specified]",
       "partners": "[Partners to be specified]"
     },
-    "photos": {
-      "before": "avant",
-      "during": "pendant",
-      "after": "apres"
-    },
     placeholder: true
   },
   {
@@ -190,11 +165,6 @@ window.PROJECTS = [
       "results": "More dry-season farming.",
       "client": "[Client to be specified]",
       "partners": "[Partners to be specified]"
-    },
-    "photos": {
-      "before": "avant",
-      "during": "pendant",
-      "after": "apres"
     },
     placeholder: true
   }

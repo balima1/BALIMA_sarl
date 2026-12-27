@@ -7,7 +7,6 @@
   let filter = 'all';
   let current = null;
   let shots = [];
-  let index = 0;
 
   const t = (key, fr) => window.i18n.t(key, fr);
   const data = (p) => p[window.i18n.lang] || p.fr;
@@ -30,27 +29,24 @@
   function openSheet(p) {
     current = p;
     const d = data(p);
-    shots = [['main', 'Vue du projet', p.image], ['before', 'Avant travaux', p.photos?.before],
-      ['during', 'Pendant les travaux', p.photos?.during], ['after', 'Après travaux', p.photos?.after]]
-      .filter((s) => s[2]).map(([key, fr, name]) => ({ name, label: t(`pr.${key}`, fr) }));
+    shots = [{ name: p.image, label: d.title }];
     const rows = [['location', 'Localisation', d.location], ['client', 'Maître d’ouvrage', d.client], ['year', 'Année de réalisation', p.year],
       ['partners', 'Partenaires', d.partners], ['works', 'Nature des travaux', d.works], ['specs', 'Caractéristiques techniques', d.specs],
       ['results', 'Résultats et impacts', d.results]].filter((r) => r[2])
       .map(([k, fr, v]) => `<dt>${esc(t(`pr.${k}`, fr))}</dt><dd>${esc(v)}</dd>`).join('');
     sheet.innerHTML = `<button type="button" class="close">${esc(t('pr.close', 'Fermer'))}</button><div class="sheet-body">
       <h2 id="sheet-title">${esc(d.title)}</h2>${todo(p)}<p>${esc(d.summary)}</p><dl>${rows}</dl>
-      <h3>${esc(t('pr.gallery', 'Photographies'))}</h3><div class="gallery">${shots.map((s, i) => `<button type="button" data-shot="${i}" title="${esc(t('pr.zoom', 'Agrandir'))}">${picture(s.name, s.label)}${esc(s.label)}</button>`).join('')}</div></div>`;
+      <h3>${esc(t('pr.gallery', 'Photographies'))}</h3><div class="gallery single">${shots.map((s, i) => `<button type="button" data-shot="${i}" title="${esc(t('pr.zoom', 'Agrandir'))}">${picture(s.name, s.label)}</button>`).join('')}</div></div>`;
     if (!sheet.open) sheet.showModal();
     sheet.scrollTop = 0;
   }
 
   function showShot(i) {
-    index = (i + shots.length) % shots.length;
-    const s = shots[index];
+    const s = shots[i];
     const img = box.querySelector('img');
     img.src = path(s.name, 'jpg');
     img.alt = s.label;
-    box.querySelector('figcaption').textContent = `${s.label} (${index + 1}/${shots.length})`;
+    box.querySelector('figcaption').textContent = s.label;
     box.querySelector('.todo').hidden = !current.placeholder;
   }
 
@@ -72,12 +68,6 @@
   });
   box.addEventListener('click', (e) => {
     if (e.target === box || e.target.closest('.close')) box.close();
-    else if (e.target.closest('.prev')) showShot(index - 1);
-    else if (e.target.closest('.next')) showShot(index + 1);
-  });
-  box.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft') showShot(index - 1);
-    if (e.key === 'ArrowRight') showShot(index + 1);
   });
   document.addEventListener('langchange', () => {
     render();
