@@ -1,6 +1,7 @@
 {
   "a11y.menu": "Open menu",
   "a11y.nav": "Main navigation",
+  "a11y.pause": "Pause or resume the slideshow",
   "a11y.skip": "Skip to content",
   "about.dg": "Our Managing Director",
   "about.figures": "Key figures",
@@ -18,6 +19,9 @@
   "alt.agri": "Agricultural water works",
   "alt.hero": "Water tower and pumping station in a village",
   "alt.m1": "Portrait of the Managing Director",
+  "alt.s2": "Steel water tower in a village",
+  "alt.s3": "Pipes and valve of a water network",
+  "alt.s4": "Water flowing into cupped hands",
   "alt.san": "Sanitation",
   "alt.team": "Engineers reviewing a plan in front of a treatment plant",
   "alt.water": "Drinking water",

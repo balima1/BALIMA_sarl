@@ -1,6 +1,7 @@
 {
   "a11y.menu": "Ouvrir le menu",
   "a11y.nav": "Navigation principale",
+  "a11y.pause": "Arrêter ou relancer le diaporama",
   "a11y.skip": "Aller au contenu",
   "about.dg": "Notre Directeur général",
   "about.figures": "Nos chiffres clés",
@@ -18,6 +19,9 @@
   "alt.agri": "Aménagements hydro-agricoles",
   "alt.hero": "Château d’eau et station de pompage dans un village",
   "alt.m1": "Portrait du Directeur général",
+  "alt.s2": "Château d’eau métallique dans un village",
+  "alt.s3": "Conduites et vanne d’un réseau d’eau",
+  "alt.s4": "Eau qui coule dans des mains",
   "alt.san": "Assainissement",
   "alt.team": "Ingénieurs examinant un plan devant une station de traitement",
   "alt.water": "Eau potable",
