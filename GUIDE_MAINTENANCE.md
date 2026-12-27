@@ -45,3 +45,7 @@ Les textes des projets sont dans ce fichier (et non dans les JSON) pour qu'un pr
 Vérifier les chiffres clés, l’histoire, les projets, les horaires et les aspects techniques : ils sont provisoires.
 Remettre les coordonnées officielles, puis retirer la mention « Version de démonstration » (`foot.demo`)
 et la ligne `noindex` marquée PROVISOIRE dans chaque page.
+
+## Réseaux sociaux et formulaire
+Liens des icônes : objet `SOCIAL` au début de `assets/js/main.js`.
+Identifiant Formspree : `FORMSPREE_ID` au début de `assets/js/form.js`.
