@@ -25,7 +25,7 @@
       if (!LANGS.includes(lang)) lang = 'fr';
       try {
         if (!cache[lang]) {
-          const res = await fetch(`locales/${lang}.json?v=4`);
+          const res = await fetch(`locales/${lang}.json?v=5`);
           if (!res.ok) throw new Error(res.status);
           cache[lang] = await res.json();
         }
