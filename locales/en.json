@@ -152,6 +152,8 @@
   "stat.p.d": "Boreholes, water networks, sanitation and irrigation schemes.",
   "stat.r": "Regions covered",
   "stat.r.d": "Work in urban and rural areas.",
+  "stat.v": "Site visits",
+  "stat.v.d": "Total since the counter was installed.",
   "stat.y": "Years of experience",
   "stat.y.d": "Working with public and private clients.",
   "subj.autre": "Other",

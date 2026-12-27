@@ -152,6 +152,8 @@
   "stat.p.d": "Forages, réseaux AEP, assainissement et périmètres irrigués.",
   "stat.r": "Régions couvertes",
   "stat.r.d": "Interventions en zones urbaines et rurales.",
+  "stat.v": "Visites du site",
+  "stat.v.d": "Nombre cumulé depuis la mise en place du compteur.",
   "stat.y": "Années d’expérience",
   "stat.y.d": "Présence auprès de maîtres d’ouvrage publics et privés.",
   "subj.autre": "Autre",
