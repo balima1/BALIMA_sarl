@@ -163,3 +163,7 @@ input,select,textarea{width:100%;font:inherit;padding:11px 14px;border:1px solid
 .brand .logo{height:52px;width:auto;border-radius:8px;background:#fff}
 .card h3,.card .card-title{font-weight:700;text-align:center;width:100%;justify-content:center}
 .infos h3{text-align:left}
+/* Photos provisoires : le cadrage s'adapte à toute taille d'image */
+.split>.frame img{aspect-ratio:4/3;object-fit:cover}
+.dg>.frame img{object-position:50% 25%}
+.slide img,.slide:nth-child(2) img{object-position:50% 30%}
