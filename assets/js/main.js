@@ -13,3 +13,24 @@
   });
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 })();
+
+/* Diaporama de l'accueil : une image toutes les 5 secondes. */
+(() => {
+  const slides = document.querySelectorAll('.slide');
+  const button = document.querySelector('.pause');
+  if (slides.length < 2 || !button) return;
+  let current = 0;
+  let timer = null;
+  const next = () => {
+    slides[current].classList.remove('on');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('on');
+  };
+  const run = (on) => {
+    clearInterval(timer);
+    timer = on ? setInterval(next, 5000) : null;
+    button.textContent = on ? '❚❚' : '▶';
+  };
+  button.addEventListener('click', () => run(!timer));
+  run(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+})();
