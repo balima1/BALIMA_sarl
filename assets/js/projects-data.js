@@ -1,15 +1,14 @@
 /*
  * RÉALISATIONS — pour ajouter un projet, copiez un bloc { ... } et modifiez-le.
  * category : "water" (eau potable), "san" (assainissement) ou "agri" (hydro-agricole).
- * image : nom du fichier photo (une seule par projet), pris dans de assets/img/projects/, sans extension
- *   (il faut : nom.jpg, nom.webp, nom-600.jpg et nom-600.webp).
+ * image : nom du fichier .jpg de assets/img/photos/, sans extension.
  * Ces projets sont FICTIFS : à remplacer, puis supprimez "placeholder: true".
  */
 window.PROJECTS = [
   {
     "id": "kaya",
     "category": "water",
-    "image": "projet-kaya",
+    "image": "realisation1",
     "year": "2024",
     "fr": {
       "location": "Kaya, Centre-Nord",
@@ -36,7 +35,7 @@ window.PROJECTS = [
   {
     "id": "bobo",
     "category": "san",
-    "image": "projet-bobo",
+    "image": "realisation2",
     "year": "2023",
     "fr": {
       "location": "Bobo-Dioulasso, Hauts-Bassins",
@@ -63,7 +62,7 @@ window.PROJECTS = [
   {
     "id": "bagre",
     "category": "agri",
-    "image": "projet-bagre",
+    "image": "realisation3",
     "year": "2022",
     "fr": {
       "location": "Bagré, Centre-Est",
@@ -90,7 +89,7 @@ window.PROJECTS = [
   {
     "id": "tenkodogo",
     "category": "water",
-    "image": "projet-tenkodogo",
+    "image": "realisation4",
     "year": "2023",
     "fr": {
       "location": "Tenkodogo, Centre-Est",
@@ -117,7 +116,7 @@ window.PROJECTS = [
   {
     "id": "koudougou",
     "category": "san",
-    "image": "projet-koudougou",
+    "image": "realisation5",
     "year": "2024",
     "fr": {
       "location": "Koudougou, Centre-Ouest",
@@ -144,7 +143,7 @@ window.PROJECTS = [
   {
     "id": "banfora",
     "category": "agri",
-    "image": "projet-banfora",
+    "image": "realisation6",
     "year": "2022",
     "fr": {
       "location": "Banfora, Cascades",

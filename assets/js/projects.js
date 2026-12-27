@@ -11,16 +11,16 @@
   const t = (key, fr) => window.i18n.t(key, fr);
   const data = (p) => p[window.i18n.lang] || p.fr;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const path = (name, ext) => `assets/img/projects/${name}.${ext}`;
+  const path = (name) => `assets/img/photos/${name}.jpg`;
   const todo = (p, cls = '') => (p.placeholder ? `<span class="todo ${cls}">${esc(t('common.replace', 'À remplacer'))}</span>` : '');
-  const picture = (name, alt) => `<picture><source type="image/webp" srcset="${path(`${name}-600`, 'webp')}"><img src="${path(`${name}-600`, 'jpg')}" alt="${esc(alt)}" width="600" height="375" loading="lazy"></picture>`;
+  const picture = (name, alt) => `<img src="${path(name)}" alt="${esc(alt)}" width="600" height="375" loading="lazy">`;
 
   function render() {
     const items = window.PROJECTS.filter((p) => filter === 'all' || p.category === filter);
     list.innerHTML = items.map((p) => {
       const d = data(p);
-      return `<li class="card media"><div class="frame">${picture(p.image, d.title)}<span class="tag ${p.category}">${esc(p.category === 'agri' ? t('pr.tag.agri', 'Hydro-agricole') : t(...CAT[p.category]))}</span>${todo(p, 'on-img')}</div>
-        <div class="pad"><p class="where">${esc(d.location)}</p><h2 class="card-title">${esc(d.title)}</h2><p>${esc(d.summary)}</p>
+      return `<li class="card media"><div class="frame">${picture(p.image, d.title)}<span class="tag ${p.category}">${esc(p.category === 'agri' ? t('pr.tag.agri', 'Hydro-agricole') : t(...CAT[p.category]))}</span></div>
+        <div class="pad"><p class="where">${esc(d.location)}</p><h2 class="card-title">${esc(d.title)}</h2><p>${esc(d.summary)}</p>${todo(p)}
         <button type="button" class="more" data-id="${esc(p.id)}">${esc(t('pr.open', 'Voir la fiche projet'))} →</button></div></li>`;
     }).join('');
     document.getElementById('count').textContent = items.length;
@@ -44,7 +44,7 @@
   function showShot(i) {
     const s = shots[i];
     const img = box.querySelector('img');
-    img.src = path(s.name, 'jpg');
+    img.src = path(s.name);
     img.alt = s.label;
     box.querySelector('figcaption').textContent = s.label;
     box.querySelector('.todo').hidden = !current.placeholder;
