@@ -79,3 +79,19 @@ if (GOATCOUNTER) {
   s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
   document.body.append(s);
 }
+
+/* Nombre cumulé de visites (page À propos).
+   Nécessite l'option « Allow adding visitor counts on your website » dans les réglages GoatCounter. */
+(() => {
+  const output = document.querySelector('[data-visits]');
+  if (!output || !GOATCOUNTER) return;
+  fetch(`https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json`)
+    .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
+    .then(({ count }) => {
+      const total = String(count).replace(/\D/g, '');
+      if (!total) return;
+      output.textContent = Number(total).toLocaleString('fr-FR');
+      output.closest('li').hidden = false;
+    })
+    .catch(() => {}); // compteur indisponible : la case reste masquée
+})();
