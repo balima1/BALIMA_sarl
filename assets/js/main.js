@@ -68,3 +68,14 @@ document.querySelectorAll('[data-social]').forEach((a) => { a.href = SOCIAL[a.da
   const list = document.getElementById('projects');
   if (list) new MutationObserver(() => watch(list.querySelectorAll(':scope > li'))).observe(list, { childList: true });
 })();
+
+/* Mesure d'audience (GoatCounter, sans cookies). */
+// Écrivez entre les apostrophes votre code GoatCounter (ex. 'mtpsarl'). Vide = désactivé.
+const GOATCOUNTER = 'balima';
+if (GOATCOUNTER) {
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://gc.zgo.at/count.js';
+  s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+  document.body.append(s);
+}
