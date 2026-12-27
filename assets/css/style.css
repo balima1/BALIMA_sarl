@@ -1,4 +1,4 @@
-/* BALIMA SARL — styles principaux. Les couleurs de la charte sont définies ici. */
+/* MTP SARL — styles principaux. Les couleurs de la charte sont définies ici. */
 :root{--blue:#0A4D8C;--blue-2:#1E7BBF;--green:#2E8B57;--green-d:#247048;--green-2:#4CAF50;--white:#fff;--gray:#F5F7FA;--text:#333;--orange:#F39C12;--navy:#061c3a;--line:#dfe5ee;--shadow:0 8px 28px rgba(10,77,140,.10);--title:Montserrat,system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -159,3 +159,7 @@ input,select,textarea{width:100%;font:inherit;padding:11px 14px;border:1px solid
 .slide{transition:opacity 1.2s!important}
 @media (prefers-reduced-motion:reduce){.reveal.in{animation-name:fondu}}
 @media print{.reveal{opacity:1}}
+/* Logo MTP et titres des cartes */
+.brand .logo{height:52px;width:auto;border-radius:8px;background:#fff}
+.card h3,.card .card-title{font-weight:700;text-align:center;width:100%;justify-content:center}
+.infos h3{text-align:left}
