@@ -1,3 +1,11 @@
+/* Adresses des réseaux sociaux : modifiez-les ici, elles s'appliquent à toutes les pages. */
+const SOCIAL = {
+  whatsapp: 'https://wa.me/22677465226',
+  linkedin: 'https://www.linkedin.com/', // <-- adresse de votre page LinkedIn
+  facebook: 'https://www.facebook.com/', // <-- adresse de votre page Facebook
+};
+document.querySelectorAll('[data-social]').forEach((a) => { a.href = SOCIAL[a.dataset.social]; });
+
 /* Menu mobile et année du pied de page. */
 (() => {
   const burger = document.querySelector('.burger');

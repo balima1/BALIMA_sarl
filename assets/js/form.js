@@ -1,5 +1,6 @@
 /* Formulaire de contact (Formspree). */
-const FORMSPREE_ID = 'VOTRE_ID'; // <-- remplacez par l'identifiant de votre formulaire Formspree
+// Collez entre les apostrophes l'identifiant (ou l'adresse complète) de votre formulaire Formspree.
+const FORMSPREE_ID = 'VOTRE_ID';
 
 (() => {
   const form = document.getElementById('formulaire');
@@ -51,7 +52,7 @@ const FORMSPREE_ID = 'VOTRE_ID'; // <-- remplacez par l'identifiant de votre for
     button.disabled = true;
     say('form.sending');
     try {
-      const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+      const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID.trim().split('/').pop()}`, {
         method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' },
       });
       if (!res.ok) throw new Error(res.status);
