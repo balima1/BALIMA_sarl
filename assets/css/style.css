@@ -167,3 +167,6 @@ input,select,textarea{width:100%;font:inherit;padding:11px 14px;border:1px solid
 .split>.frame img{aspect-ratio:4/3;object-fit:cover}
 .dg>.frame img{object-position:50% 25%}
 .slide img,.slide:nth-child(2) img{object-position:50% 30%}
+/* Portrait du Directeur général, format 4:5 */
+.split.dg>.frame{max-width:420px;width:100%;justify-self:center}
+.split.dg>.frame img{aspect-ratio:4/5}
