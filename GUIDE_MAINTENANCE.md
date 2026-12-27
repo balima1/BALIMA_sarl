@@ -42,3 +42,7 @@ Seulement une fois le contenu réel en place :
 - projets : supprimer la ligne `placeholder: true` du projet.
 
 Retirer aussi la phrase « Valeurs indicatives, à valider » (`about.figures.sub`) après validation des chiffres.
+
+## Après une modification du style ou des scripts
+Augmenter le numéro `?v=4` dans toutes les pages HTML (et dans `assets/js/i18n.js` pour les traductions) :
+les navigateurs rechargeront alors les nouveaux fichiers.
