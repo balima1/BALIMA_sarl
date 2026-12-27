@@ -14,22 +14,25 @@ Rechercher `79 70 70 91`, `22679707091`, `mtp-sarl@gmail.com`, `Secteur 09`, `55
 Carte : dans `contact.html`, remplacer `12.3714,-1.5197` par la position exacte du siège.
 
 ## Remplacer une image
-    python outils/optimiser_image.py photo.jpg assets/img/services/eau-potable
-Reprendre le nom de l'image à remplacer. La bannière d'accueil utilise `assets/img/hero/accueil`
-(`.jpg`, `.webp`, `-800.jpg`, `-800.webp` ; à préparer avec un éditeur d’images, 1376 et 800 px de large) et `partage.jpg` (1200 × 630).
-Portraits : `assets/img/team/membre-1.jpg` et `.webp` (600 × 450), sans version mobile.
-Logo : remplacer `assets/img/logo/logo-mtp.png` et `favicon.png`.
+Toutes les photos sont dans `assets/img/photos/`. Pour en changer une, envoyer un fichier **portant exactement
+le même nom** (extension `.jpg` comprise, en minuscules). Attendre environ 10 minutes, puis recharger.
+
+| Fichier | Emplacement |
+|---|---|
+| `acceuil.1.jpg` à `acceuil.6.jpg` | diaporama de l’accueil (paysage, 1600 px de large ou plus) |
+| `a_propos1.jpg` | présentation (accueil) et « Notre histoire » |
+| `eau_potable1.jpg`, `assainissement1.jpg`, `am_nagement.jpg` | les trois domaines (accueil et services) |
+| `realisation1.jpg` à `realisation6.jpg` | les six projets |
+| `directeur.jpg` | Directeur général |
+
+Logo : `assets/img/logo/logo-mtp.png` et `favicon.png`.
 
 ## Aspects techniques des prestations
 Dans `services.html`, chaque prestation est un bloc `<details>`. Modifier le texte dans ce bloc et sous la même
 clé dans `locales/fr.json` et `en.json`.
 
-## Diaporama de l’accueil
-Images : `assets/img/hero/accueil` puis `slide-2`, `slide-3`, `slide-4` (`.jpg` et `.webp`).
-Largeur conseillée : 1600 px au moins. Garder les mêmes noms pour les remplacer.
-
 ## Ajouter un projet
-1. Préparer les photos avec l'outil ci-dessus, dans `assets/img/projects/`.
+1. Envoyer la photo (`.jpg`) dans `assets/img/photos/`.
 2. Dans `assets/js/projects-data.js`, copier un bloc, changer `id` (unique), les textes `fr` et `en`,
    `category` et `image` (une seule photo par projet).
 
