@@ -25,6 +25,10 @@ Logo : remplacer `assets/img/logo/logo.svg`.
 Dans `services.html`, chaque prestation est un bloc `<details>`. Modifier le texte dans ce bloc et sous la même
 clé dans `locales/fr.json` et `en.json`.
 
+## Diaporama de l’accueil
+Images : `assets/img/hero/accueil` puis `slide-2`, `slide-3`, `slide-4` (`.jpg` et `.webp`).
+Largeur conseillée : 1600 px au moins. Garder les mêmes noms pour les remplacer.
+
 ## Ajouter un projet
 1. Préparer les photos avec l'outil ci-dessus, dans `assets/img/projects/`.
 2. Dans `assets/js/projects-data.js`, copier un bloc, changer `id` (unique), les textes `fr` et `en`,
