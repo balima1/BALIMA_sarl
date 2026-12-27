@@ -12,7 +12,6 @@
   const data = (p) => p[window.i18n.lang] || p.fr;
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const path = (name) => `assets/img/photos/${name}.jpg`;
-  const todo = (p, cls = '') => (p.placeholder ? `<span class="todo ${cls}">${esc(t('common.replace', 'À remplacer'))}</span>` : '');
   const picture = (name, alt) => `<img src="${path(name)}" alt="${esc(alt)}" width="600" height="375" loading="lazy">`;
 
   function render() {
@@ -20,7 +19,7 @@
     list.innerHTML = items.map((p) => {
       const d = data(p);
       return `<li class="card media"><div class="frame">${picture(p.image, d.title)}<span class="tag ${p.category}">${esc(p.category === 'agri' ? t('pr.tag.agri', 'Hydro-agricole') : t(...CAT[p.category]))}</span></div>
-        <div class="pad"><p class="where">${esc(d.location)}</p><h2 class="card-title">${esc(d.title)}</h2><p>${esc(d.summary)}</p>${todo(p)}
+        <div class="pad"><p class="where">${esc(d.location)}</p><h2 class="card-title">${esc(d.title)}</h2><p>${esc(d.summary)}</p>
         <button type="button" class="more" data-id="${esc(p.id)}">${esc(t('pr.open', 'Voir la fiche projet'))} →</button></div></li>`;
     }).join('');
     document.getElementById('count').textContent = items.length;
@@ -35,7 +34,7 @@
       ['results', 'Résultats et impacts', d.results]].filter((r) => r[2])
       .map(([k, fr, v]) => `<dt>${esc(t(`pr.${k}`, fr))}</dt><dd>${esc(v)}</dd>`).join('');
     sheet.innerHTML = `<button type="button" class="close">${esc(t('pr.close', 'Fermer'))}</button><div class="sheet-body">
-      <h2 id="sheet-title">${esc(d.title)}</h2>${todo(p)}<p>${esc(d.summary)}</p><dl>${rows}</dl>
+      <h2 id="sheet-title">${esc(d.title)}</h2><p>${esc(d.summary)}</p><dl>${rows}</dl>
       <h3>${esc(t('pr.gallery', 'Photographies'))}</h3><div class="gallery single">${shots.map((s, i) => `<button type="button" data-shot="${i}" title="${esc(t('pr.zoom', 'Agrandir'))}">${picture(s.name, s.label)}</button>`).join('')}</div></div>`;
     if (!sheet.open) sheet.showModal();
     sheet.scrollTop = 0;
@@ -47,7 +46,6 @@
     img.src = path(s.name);
     img.alt = s.label;
     box.querySelector('figcaption').textContent = s.label;
-    box.querySelector('.todo').hidden = !current.placeholder;
   }
 
   document.querySelectorAll('[data-filter]').forEach((b) => b.addEventListener('click', () => {

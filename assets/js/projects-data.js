@@ -2,7 +2,7 @@
  * RÉALISATIONS — pour ajouter un projet, copiez un bloc { ... } et modifiez-le.
  * category : "water" (eau potable), "san" (assainissement) ou "agri" (hydro-agricole).
  * image : nom du fichier .jpg de assets/img/photos/, sans extension.
- * Ces projets sont FICTIFS : à remplacer, puis supprimez "placeholder: true".
+ * Ces projets sont FICTIFS : à remplacer par les vraies références avant la mise en ligne définitive.
  */
 window.PROJECTS = [
   {
@@ -17,8 +17,8 @@ window.PROJECTS = [
       "works": "Forages, pompage solaire, réservoir surélevé et pose de conduites",
       "specs": "3 forages ; réservoir de 200 m³ ; réseau de 14 km",
       "results": "Amélioration de l’accès à l’eau potable pour les ménages desservis.",
-      "client": "[Maître d’ouvrage à préciser]",
-      "partners": "[Partenaires à préciser]"
+      "client": "",
+      "partners": ""
     },
     "en": {
       "location": "Kaya, Centre-Nord",
@@ -27,10 +27,9 @@ window.PROJECTS = [
       "works": "Drilling, solar pumping, elevated tank and pipe laying",
       "specs": "3 boreholes; 200 m³ tank; 14 km network",
       "results": "Better access to drinking water for the households served.",
-      "client": "[Client to be specified]",
-      "partners": "[Partners to be specified]"
-    },
-    placeholder: true
+      "client": "",
+      "partners": ""
+    }
   },
   {
     "id": "bobo",
@@ -44,8 +43,8 @@ window.PROJECTS = [
       "works": "Génie civil des bassins et réseau de collecte",
       "specs": "Bassins de lagunage ; réseau collecteur",
       "results": "Traitement des effluents avant leur rejet.",
-      "client": "[Maître d’ouvrage à préciser]",
-      "partners": "[Partenaires à préciser]"
+      "client": "",
+      "partners": ""
     },
     "en": {
       "location": "Bobo-Dioulasso, Hauts-Bassins",
@@ -54,10 +53,9 @@ window.PROJECTS = [
       "works": "Basin civil works and collection network",
       "specs": "Lagoon basins; collector network",
       "results": "Effluent treated before discharge.",
-      "client": "[Client to be specified]",
-      "partners": "[Partners to be specified]"
-    },
-    placeholder: true
+      "client": "",
+      "partners": ""
+    }
   },
   {
     "id": "bagre",
@@ -71,8 +69,8 @@ window.PROJECTS = [
       "works": "Terrassement, ouvrages de prise et canaux",
       "specs": "120 ha ; irrigation gravitaire",
       "results": "Irrigation sécurisée pour environ 450 exploitants.",
-      "client": "[Maître d’ouvrage à préciser]",
-      "partners": "[Partenaires à préciser]"
+      "client": "",
+      "partners": ""
     },
     "en": {
       "location": "Bagré, Centre-Est",
@@ -81,10 +79,9 @@ window.PROJECTS = [
       "works": "Earthworks, intake structures and canals",
       "specs": "120 ha; gravity irrigation",
       "results": "Secure irrigation for about 450 farmers.",
-      "client": "[Client to be specified]",
-      "partners": "[Partners to be specified]"
-    },
-    placeholder: true
+      "client": "",
+      "partners": ""
+    }
   },
   {
     "id": "tenkodogo",
@@ -98,8 +95,8 @@ window.PROJECTS = [
       "works": "Études géophysiques, foration et équipement",
       "specs": "25 forages ; essais de débit de 72 h",
       "results": "Points d’eau rapprochés des villages bénéficiaires.",
-      "client": "[Maître d’ouvrage à préciser]",
-      "partners": "[Partenaires à préciser]"
+      "client": "",
+      "partners": ""
     },
     "en": {
       "location": "Tenkodogo, Centre-Est",
@@ -108,10 +105,9 @@ window.PROJECTS = [
       "works": "Geophysical surveys, drilling and equipment",
       "specs": "25 boreholes; 72-hour pumping tests",
       "results": "Water points closer to the villages served.",
-      "client": "[Client to be specified]",
-      "partners": "[Partners to be specified]"
-    },
-    placeholder: true
+      "client": "",
+      "partners": ""
+    }
   },
   {
     "id": "koudougou",
@@ -125,8 +121,8 @@ window.PROJECTS = [
       "works": "Caniveaux en béton et latrines écologiques",
       "specs": "3,2 km de caniveaux ; 18 blocs de latrines",
       "results": "Meilleures conditions d’hygiène pour les élèves.",
-      "client": "[Maître d’ouvrage à préciser]",
-      "partners": "[Partenaires à préciser]"
+      "client": "",
+      "partners": ""
     },
     "en": {
       "location": "Koudougou, Centre-Ouest",
@@ -135,10 +131,9 @@ window.PROJECTS = [
       "works": "Concrete drains and ecological latrines",
       "specs": "3.2 km of drains; 18 latrine blocks",
       "results": "Better hygiene conditions for pupils.",
-      "client": "[Client to be specified]",
-      "partners": "[Partners to be specified]"
-    },
-    placeholder: true
+      "client": "",
+      "partners": ""
+    }
   },
   {
     "id": "banfora",
@@ -152,8 +147,8 @@ window.PROJECTS = [
       "works": "Aménagement de bas-fond et réseau goutte-à-goutte",
       "specs": "65 ha ; pompage solaire",
       "results": "Extension des cultures en saison sèche.",
-      "client": "[Maître d’ouvrage à préciser]",
-      "partners": "[Partenaires à préciser]"
+      "client": "",
+      "partners": ""
     },
     "en": {
       "location": "Banfora, Cascades",
@@ -162,9 +157,8 @@ window.PROJECTS = [
       "works": "Lowland works and drip network",
       "specs": "65 ha; solar pumping",
       "results": "More dry-season farming.",
-      "client": "[Client to be specified]",
-      "partners": "[Partners to be specified]"
-    },
-    placeholder: true
+      "client": "",
+      "partners": ""
+    }
   }
 ];
